@@ -83,7 +83,15 @@ Không. Toàn bộ thao tác định dạng văn bản và tạo PDF chạy **ho
 Bản `v2.61` đã tối ưu tốc độ và sửa lỗi nhảy trang ở bảng gộp ô; tuy nhiên bảng vài trăm dòng vẫn có thể chạy **hơn một phút**. Trong lúc cửa sổ tiến trình đang chạy, vui lòng không gõ phím hay bấm chuột trong Word.
 
 ### Công cụ có tự sửa lỗi chính tả không?
-**Không.** VBChuan Word không có tính năng soát chính tả hay kiểm tra ngữ pháp, và không tự chỉnh sửa tính đúng/sai của nội dung do AI tạo ra. Luôn đọc lại kỹ văn bản trước khi trình ký.
+**Chưa có trong `v2.61`.** VBChuan Word `v2.61` không có tính năng soát chính tả hay kiểm tra ngữ pháp, và không tự chỉnh sửa tính đúng/sai của nội dung do AI tạo ra *(chức năng soát, sửa lỗi chính tả đang nằm trong định hướng phát triển cho các bản tới)*. Luôn đọc lại kỹ văn bản trước khi trình ký.
+
+---
+
+## Định hướng phát triển & Dịch vụ tự động hóa theo yêu cầu
+
+- **Sứ mệnh:** Giảm tải tối đa thao tác thủ công lặp lại để người làm văn phòng chỉ tập trung vào nội dung cốt lõi, hướng tới **tự động hóa các quy trình nghiệp vụ văn phòng**.
+- **Định hướng các bản tới (chưa có trong `v2.61`):** bổ sung **soát, sửa lỗi chính tả**, **in trộn thư / tạo quyết định hàng loạt**, thêm tiện ích Word và mở rộng hệ sinh thái **`VBChuan Excel`**.
+- **Nhận làm tool tự động hóa theo yêu cầu:** Ngoài phần mềm miễn phí VBChuan, tác giả nhận thiết kế và lập trình phần mềm/tool tự động hóa cho **Word, Excel, Microsoft Office và các công cụ Google (Docs, Sheets, Apps Script)** theo yêu cầu riêng. Liên hệ qua [**mã QR Zalo chính thức**](https://zaloapp.com/qr/p/140tqpv8qypx) *(không công khai số điện thoại cá nhân; tách biệt hoàn toàn với bản VBChuan miễn phí)*.
 
 ---
 
