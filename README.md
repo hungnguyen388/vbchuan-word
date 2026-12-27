@@ -34,7 +34,7 @@ Khác với cách làm cũ phải **chỉnh tay hoặc bấm lẻ tẻ từng c�
 
 | Chức năng | Căn cứ / Mục đích | Điểm chính |
 | :--- | :--- | :--- |
-| **Văn bản UBND** | Nghị định 30/2020/NĐ-CP | Chỉnh lề, phông Times New Roman Unicode `14pt`, giãn dòng `1,1`, thụt đầu dòng `1,27 cm`; xóa dòng trống thừa; dựng lại khung Quốc hiệu & khung ký chuẩn 1x2 không viền (`7,6 cm | 8,4 cm`); căn *"Kính gửi"*; đánh số trang giữa đầu trang (ẩn trang 1); lặp tiêu đề bảng; giữ khung ký đi cùng 1–2 đoạn cuối; chống méo mã QR. |
+| **Văn bản UBND** | Nghị định 30/2020/NĐ-CP | Chỉnh lề, phông Times New Roman Unicode `14pt`, giãn dòng `1,1`, thụt đầu dòng `1,27 cm`; xóa dòng trống thừa; dựng lại khung Quốc hiệu & khung ký chuẩn 1x2 không viền (`7,6 cm \| 8,4 cm`); căn *"Kính gửi"*; đánh số trang giữa đầu trang (ẩn trang 1); lặp tiêu đề bảng; giữ khung ký đi cùng 1–2 đoạn cuối; chống méo mã QR. |
 | **Văn bản Đảng** | Hướng dẫn 05-HD/VPTW (27/5/2026) | Lề phải `1,5 cm`, giãn dòng `Exactly 18pt`, cách đoạn `6pt`, thụt đầu dòng `1 cm`; dấu `*` dưới tên cơ quan; số hiệu không dấu hai chấm (`Số 12-BC/ĐU`); năm gạch nối (`-----`) dưới trích yếu; đổi `TM./KT./TL.` sang `T/M, K/T, T/L`; `Nơi nhận` gạch chân; nhắc khi bấm nhầm nút. |
 | **Làm sạch văn bản AI** | Nội dung từ ChatGPT, Gemini, Claude | **1 nút duy nhất — không cần bôi đen** (giữ nguyên khung đầu trang và khung ký). Xóa `**`, `##`, biểu tượng, nền màu, dòng trống thừa; chuyển danh sách về gạch đầu dòng; kẻ khung bảng. |
 | **Chèn khung & In ấn** | Tiện ích thao tác nhanh | Đầu trang UBND / Đảng, Khung ký UBND / Đảng, Kẻ gạch dưới, Đánh số trang, Lặp tiêu đề, Tạo PDF, Lề/Hướng/Khổ giấy. |
